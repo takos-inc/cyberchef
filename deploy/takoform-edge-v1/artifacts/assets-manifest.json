@@ -1,0 +1,448 @@
+{
+  "files": [
+    {
+      "path": "ChefWorker.js.LICENSE.txt",
+      "url": "https://raw.githubusercontent.com/takos-inc/cyberchef/0c0a0d26859c328c3370b7046dfffe2356106831/deploy/takoform-edge-v1/artifacts/assets/ChefWorker.js.LICENSE.txt",
+      "sha256": "3e26e4c17ab2c758cb60dae19b2734da12fc07c69488a4d53f0ba5891c92ddc3",
+      "mediaType": "text/plain"
+    },
+    {
+      "path": "DishWorker.js.LICENSE.txt",
+      "url": "https://raw.githubusercontent.com/takos-inc/cyberchef/0c0a0d26859c328c3370b7046dfffe2356106831/deploy/takoform-edge-v1/artifacts/assets/DishWorker.js.LICENSE.txt",
+      "sha256": "15f431e3f96aff632feeed56565dba6f8055f4f2a2f2f0b3b668e07e36abb623",
+      "mediaType": "text/plain"
+    },
+    {
+      "path": "InputWorker.js.LICENSE.txt",
+      "url": "https://raw.githubusercontent.com/takos-inc/cyberchef/0c0a0d26859c328c3370b7046dfffe2356106831/deploy/takoform-edge-v1/artifacts/assets/InputWorker.js.LICENSE.txt",
+      "sha256": "fdc05c81e3fade72da5e0a053c831029b51e95e216e4d7727d9653f1687a1284",
+      "mediaType": "text/plain"
+    },
+    {
+      "path": "LoaderWorker.js.LICENSE.txt",
+      "url": "https://raw.githubusercontent.com/takos-inc/cyberchef/0c0a0d26859c328c3370b7046dfffe2356106831/deploy/takoform-edge-v1/artifacts/assets/LoaderWorker.js.LICENSE.txt",
+      "sha256": "71b490ffe41c2f7ced0d518cd71d1f76005b69996c98b361542ec386422aaa84",
+      "mediaType": "text/plain"
+    },
+    {
+      "path": "ZipWorker.js.LICENSE.txt",
+      "url": "https://raw.githubusercontent.com/takos-inc/cyberchef/0c0a0d26859c328c3370b7046dfffe2356106831/deploy/takoform-edge-v1/artifacts/assets/ZipWorker.js.LICENSE.txt",
+      "sha256": "0eeb5270bc2f70b8b2b5243df1a11b1c9458c178d65c10f49f6cfa47dc294eb9",
+      "mediaType": "text/plain"
+    },
+    {
+      "path": "assets/02aafe15b98928fdaa38.ttf",
+      "url": "https://raw.githubusercontent.com/takos-inc/cyberchef/0c0a0d26859c328c3370b7046dfffe2356106831/deploy/takoform-edge-v1/artifacts/assets/assets/02aafe15b98928fdaa38.ttf",
+      "sha256": "a3ef7af8b79e32a4acdf8bcd5c7d8227bdd557750f76a23ccf11ca02ab5cabe3",
+      "mediaType": "font/ttf"
+    },
+    {
+      "path": "assets/aecc661b69309290f600.ico",
+      "url": "https://raw.githubusercontent.com/takos-inc/cyberchef/0c0a0d26859c328c3370b7046dfffe2356106831/deploy/takoform-edge-v1/artifacts/assets/assets/aecc661b69309290f600.ico",
+      "sha256": "9eeb302edeb3bfeaf0164a9865c2659ba2c0403530fec2b411c1dce2c80350bd",
+      "mediaType": "image/x-icon"
+    },
+    {
+      "path": "assets/fonts/Roboto72White.fnt",
+      "url": "https://raw.githubusercontent.com/takos-inc/cyberchef/0c0a0d26859c328c3370b7046dfffe2356106831/deploy/takoform-edge-v1/artifacts/assets/assets/fonts/Roboto72White.fnt",
+      "sha256": "83bc549774011d6ce2504293f5e20d0dbda3775fd72ed9765dcb3e5cd6e9f2b9",
+      "mediaType": "text/plain"
+    },
+    {
+      "path": "assets/fonts/Roboto72White.png",
+      "url": "https://raw.githubusercontent.com/takos-inc/cyberchef/0c0a0d26859c328c3370b7046dfffe2356106831/deploy/takoform-edge-v1/artifacts/assets/assets/fonts/Roboto72White.png",
+      "sha256": "f49e52b7908d49d2559a7efff9dbb015e3a564f10338af4a7bbc60d5ab16b4ac",
+      "mediaType": "image/png"
+    },
+    {
+      "path": "assets/fonts/RobotoBlack72White.fnt",
+      "url": "https://raw.githubusercontent.com/takos-inc/cyberchef/0c0a0d26859c328c3370b7046dfffe2356106831/deploy/takoform-edge-v1/artifacts/assets/assets/fonts/RobotoBlack72White.fnt",
+      "sha256": "5b85972c940df7769793e1c88049087c3400f341641bfe5fbcbe31dfe8377656",
+      "mediaType": "text/plain"
+    },
+    {
+      "path": "assets/fonts/RobotoBlack72White.png",
+      "url": "https://raw.githubusercontent.com/takos-inc/cyberchef/0c0a0d26859c328c3370b7046dfffe2356106831/deploy/takoform-edge-v1/artifacts/assets/assets/fonts/RobotoBlack72White.png",
+      "sha256": "fce3f5574b38ebe47f9e7f04f39aa6ebe1474eda49eec599a0c78dd61d72127c",
+      "mediaType": "image/png"
+    },
+    {
+      "path": "assets/fonts/RobotoMono72White.fnt",
+      "url": "https://raw.githubusercontent.com/takos-inc/cyberchef/0c0a0d26859c328c3370b7046dfffe2356106831/deploy/takoform-edge-v1/artifacts/assets/assets/fonts/RobotoMono72White.fnt",
+      "sha256": "e6f956b7a27ba125751ad79cd11d220d101348288e10f4568a3ffd66f3f1a6b8",
+      "mediaType": "text/plain"
+    },
+    {
+      "path": "assets/fonts/RobotoMono72White.png",
+      "url": "https://raw.githubusercontent.com/takos-inc/cyberchef/0c0a0d26859c328c3370b7046dfffe2356106831/deploy/takoform-edge-v1/artifacts/assets/assets/fonts/RobotoMono72White.png",
+      "sha256": "6b03b66ea87a796ab67de0835cdf9152dae992ad961e49073f581dfd59fef584",
+      "mediaType": "image/png"
+    },
+    {
+      "path": "assets/fonts/RobotoSlab72White.fnt",
+      "url": "https://raw.githubusercontent.com/takos-inc/cyberchef/0c0a0d26859c328c3370b7046dfffe2356106831/deploy/takoform-edge-v1/artifacts/assets/assets/fonts/RobotoSlab72White.fnt",
+      "sha256": "ef4cd84f32dcb096fbc754bc18e216cf5a27b38c7b3573aa12b700d49b064545",
+      "mediaType": "text/plain"
+    },
+    {
+      "path": "assets/fonts/RobotoSlab72White.png",
+      "url": "https://raw.githubusercontent.com/takos-inc/cyberchef/0c0a0d26859c328c3370b7046dfffe2356106831/deploy/takoform-edge-v1/artifacts/assets/assets/fonts/RobotoSlab72White.png",
+      "sha256": "bb8c23755e80bcfcb46a8504433552d12b7a47db05e68072ac6cd5bdd40971bd",
+      "mediaType": "image/png"
+    },
+    {
+      "path": "assets/forge/prime.worker.min.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/cyberchef/0c0a0d26859c328c3370b7046dfffe2356106831/deploy/takoform-edge-v1/artifacts/assets/assets/forge/prime.worker.min.js",
+      "sha256": "664c15468702de680b2cc605f0e467e3d6f0bc5fd66bbb1eb2db433e4463caa1",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/main.css",
+      "url": "https://raw.githubusercontent.com/takos-inc/cyberchef/0c0a0d26859c328c3370b7046dfffe2356106831/deploy/takoform-edge-v1/artifacts/assets/assets/main.css",
+      "sha256": "7f43bab5e41318ae2d9bbd19a10230d2f32043e3d73d16f67f2643222554ef28",
+      "mediaType": "text/css"
+    },
+    {
+      "path": "assets/main.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/cyberchef/0c0a0d26859c328c3370b7046dfffe2356106831/deploy/takoform-edge-v1/artifacts/assets/assets/main.js",
+      "sha256": "d5db8bc4b25a92404abb5c68eb08476bf8e6eeae0049ab4a26031bad4ee07f52",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/main.js.LICENSE.txt",
+      "url": "https://raw.githubusercontent.com/takos-inc/cyberchef/0c0a0d26859c328c3370b7046dfffe2356106831/deploy/takoform-edge-v1/artifacts/assets/assets/main.js.LICENSE.txt",
+      "sha256": "1713a9670e10a4a1caf7771cdfcd732c85cc0689ad00800933e9392f7f27a7e6",
+      "mediaType": "text/plain"
+    },
+    {
+      "path": "assets/tesseract/lang-data/eng.traineddata.gz",
+      "url": "https://raw.githubusercontent.com/takos-inc/cyberchef/0c0a0d26859c328c3370b7046dfffe2356106831/deploy/takoform-edge-v1/artifacts/assets/assets/tesseract/lang-data/eng.traineddata.gz",
+      "sha256": "ed350f3752f81ee8f38769edc14d92d997dababe23b565c59879372cc46a2468",
+      "mediaType": "application/gzip"
+    },
+    {
+      "path": "assets/tesseract/tesseract-core.wasm.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/cyberchef/0c0a0d26859c328c3370b7046dfffe2356106831/deploy/takoform-edge-v1/artifacts/assets/assets/tesseract/tesseract-core.wasm.js",
+      "sha256": "8eca07943d2f624d5e254d602a4e3be058b22a2925467cd76f051c1fcd36ea8d",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/tesseract/worker.min.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/cyberchef/0c0a0d26859c328c3370b7046dfffe2356106831/deploy/takoform-edge-v1/artifacts/assets/assets/tesseract/worker.min.js",
+      "sha256": "50c1c38b0fca7ebd54e20c909026dcc0281296bac98da68ea9791efd14b843ce",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "assets/tesseract/worker.min.js.LICENSE.txt",
+      "url": "https://raw.githubusercontent.com/takos-inc/cyberchef/0c0a0d26859c328c3370b7046dfffe2356106831/deploy/takoform-edge-v1/artifacts/assets/assets/tesseract/worker.min.js.LICENSE.txt",
+      "sha256": "980d86295be1b66b19b80fb1e8e01c0af4e971acd2db481391110a436b3df42d",
+      "mediaType": "text/plain"
+    },
+    {
+      "path": "images/cook_male-32x32.png",
+      "url": "https://raw.githubusercontent.com/takos-inc/cyberchef/0c0a0d26859c328c3370b7046dfffe2356106831/deploy/takoform-edge-v1/artifacts/assets/images/cook_male-32x32.png",
+      "sha256": "1af9634ec949405731ff7480de7f164175cd73d7521a8b7818f157f569d7e8c0",
+      "mediaType": "image/png"
+    },
+    {
+      "path": "images/cyberchef-128x128.png",
+      "url": "https://raw.githubusercontent.com/takos-inc/cyberchef/0c0a0d26859c328c3370b7046dfffe2356106831/deploy/takoform-edge-v1/artifacts/assets/images/cyberchef-128x128.png",
+      "sha256": "d356c96b82b0b0f7baba248cb8de87bb570fc550112556f3099ed230ae8dee8d",
+      "mediaType": "image/png"
+    },
+    {
+      "path": "images/file-128x128.png",
+      "url": "https://raw.githubusercontent.com/takos-inc/cyberchef/0c0a0d26859c328c3370b7046dfffe2356106831/deploy/takoform-edge-v1/artifacts/assets/images/file-128x128.png",
+      "sha256": "a925999224175e99aa0d031e446ad76cd26dd553c2caaea19418b30eeb48da11",
+      "mediaType": "image/png"
+    },
+    {
+      "path": "images/fork_me.png",
+      "url": "https://raw.githubusercontent.com/takos-inc/cyberchef/0c0a0d26859c328c3370b7046dfffe2356106831/deploy/takoform-edge-v1/artifacts/assets/images/fork_me.png",
+      "sha256": "7944dc07e597d827892a4ebf9ac878dd760a97c9a991bc66d4d579a44fc053e8",
+      "mediaType": "image/png"
+    },
+    {
+      "path": "index.html",
+      "url": "https://raw.githubusercontent.com/takos-inc/cyberchef/0c0a0d26859c328c3370b7046dfffe2356106831/deploy/takoform-edge-v1/artifacts/assets/index.html",
+      "sha256": "fdf13f7294edb66cf2bb4a415b06d8b6113df335c21cf782b488b845d9927cf3",
+      "mediaType": "text/html"
+    },
+    {
+      "path": "modules/Bletchley.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/cyberchef/0c0a0d26859c328c3370b7046dfffe2356106831/deploy/takoform-edge-v1/artifacts/assets/modules/Bletchley.js",
+      "sha256": "f999d0b571abd68ee3072fdc80cef24519f7fa9895418a3f4b13a249a9ccc54c",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "modules/Bletchley.js.LICENSE.txt",
+      "url": "https://raw.githubusercontent.com/takos-inc/cyberchef/0c0a0d26859c328c3370b7046dfffe2356106831/deploy/takoform-edge-v1/artifacts/assets/modules/Bletchley.js.LICENSE.txt",
+      "sha256": "0d3b6b937c0764f2b550d6215f09658f25c5c390a351407980f8a8921a7042c8",
+      "mediaType": "text/plain"
+    },
+    {
+      "path": "modules/Charts.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/cyberchef/0c0a0d26859c328c3370b7046dfffe2356106831/deploy/takoform-edge-v1/artifacts/assets/modules/Charts.js",
+      "sha256": "d9ba70fd4ed231eb5dd252017892cdf8933b401ce1470e11e28f1ac1d095b5bd",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "modules/Charts.js.LICENSE.txt",
+      "url": "https://raw.githubusercontent.com/takos-inc/cyberchef/0c0a0d26859c328c3370b7046dfffe2356106831/deploy/takoform-edge-v1/artifacts/assets/modules/Charts.js.LICENSE.txt",
+      "sha256": "66ec87aeaa5f781153c1918e76d12a35d898aa0bba1c460fbfde322315027284",
+      "mediaType": "text/plain"
+    },
+    {
+      "path": "modules/Ciphers.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/cyberchef/0c0a0d26859c328c3370b7046dfffe2356106831/deploy/takoform-edge-v1/artifacts/assets/modules/Ciphers.js",
+      "sha256": "ab56fdad64ba028a4036a5af8982fce2df909beecd89be1d8183bfafc7dca1db",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "modules/Ciphers.js.LICENSE.txt",
+      "url": "https://raw.githubusercontent.com/takos-inc/cyberchef/0c0a0d26859c328c3370b7046dfffe2356106831/deploy/takoform-edge-v1/artifacts/assets/modules/Ciphers.js.LICENSE.txt",
+      "sha256": "e2008ebbd7df2890e4a43c226ca619d269339f68e382036220526d1fe89d4866",
+      "mediaType": "text/plain"
+    },
+    {
+      "path": "modules/Code.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/cyberchef/0c0a0d26859c328c3370b7046dfffe2356106831/deploy/takoform-edge-v1/artifacts/assets/modules/Code.js",
+      "sha256": "a5bc5186c23569150492ea2229418388d0ffe98c869744393bef8fe953da86ef",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "modules/Code.js.LICENSE.txt",
+      "url": "https://raw.githubusercontent.com/takos-inc/cyberchef/0c0a0d26859c328c3370b7046dfffe2356106831/deploy/takoform-edge-v1/artifacts/assets/modules/Code.js.LICENSE.txt",
+      "sha256": "3316ab9922b6fb361f5c50b896eb03883fe3021317dae4bd798c4e8cd1b59b10",
+      "mediaType": "text/plain"
+    },
+    {
+      "path": "modules/Compression.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/cyberchef/0c0a0d26859c328c3370b7046dfffe2356106831/deploy/takoform-edge-v1/artifacts/assets/modules/Compression.js",
+      "sha256": "84a45a4637b998dc82ab15bc5975257eafdd0a23cc26d2ed21e85f2bc926f4e9",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "modules/Compression.js.LICENSE.txt",
+      "url": "https://raw.githubusercontent.com/takos-inc/cyberchef/0c0a0d26859c328c3370b7046dfffe2356106831/deploy/takoform-edge-v1/artifacts/assets/modules/Compression.js.LICENSE.txt",
+      "sha256": "166c16f1e388d929dea50cb7e2fdb6d33debc4126c89095ae0b2a587f781bfd6",
+      "mediaType": "text/plain"
+    },
+    {
+      "path": "modules/Crypto.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/cyberchef/0c0a0d26859c328c3370b7046dfffe2356106831/deploy/takoform-edge-v1/artifacts/assets/modules/Crypto.js",
+      "sha256": "660b313ec9f438a12f252e637e71ce65308ee1f99617c138211cca9f975765c4",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "modules/Crypto.js.LICENSE.txt",
+      "url": "https://raw.githubusercontent.com/takos-inc/cyberchef/0c0a0d26859c328c3370b7046dfffe2356106831/deploy/takoform-edge-v1/artifacts/assets/modules/Crypto.js.LICENSE.txt",
+      "sha256": "3179f928e54fa48599b013805f12c1119fb33a9ceaaacb22e43856d90b9a7b7d",
+      "mediaType": "text/plain"
+    },
+    {
+      "path": "modules/Diff.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/cyberchef/0c0a0d26859c328c3370b7046dfffe2356106831/deploy/takoform-edge-v1/artifacts/assets/modules/Diff.js",
+      "sha256": "942486d142715999cc0978b969809a85a8241a7b9802583c113a496baa0f2449",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "modules/Diff.js.LICENSE.txt",
+      "url": "https://raw.githubusercontent.com/takos-inc/cyberchef/0c0a0d26859c328c3370b7046dfffe2356106831/deploy/takoform-edge-v1/artifacts/assets/modules/Diff.js.LICENSE.txt",
+      "sha256": "509053d2641cfb8555ba2fb52cf1f1f2681971f45cab68fb841719c56141b06e",
+      "mediaType": "text/plain"
+    },
+    {
+      "path": "modules/Encodings.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/cyberchef/0c0a0d26859c328c3370b7046dfffe2356106831/deploy/takoform-edge-v1/artifacts/assets/modules/Encodings.js",
+      "sha256": "cc639fc55dfa85dcfb33f5eae5ad8bfe568d236c5dce1ffd9c9098a06eec899c",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "modules/Encodings.js.LICENSE.txt",
+      "url": "https://raw.githubusercontent.com/takos-inc/cyberchef/0c0a0d26859c328c3370b7046dfffe2356106831/deploy/takoform-edge-v1/artifacts/assets/modules/Encodings.js.LICENSE.txt",
+      "sha256": "8fd856068cfae3993554e187ff68ffa2bb6e3924cdff4bdedc8d3716b777756e",
+      "mediaType": "text/plain"
+    },
+    {
+      "path": "modules/File.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/cyberchef/0c0a0d26859c328c3370b7046dfffe2356106831/deploy/takoform-edge-v1/artifacts/assets/modules/File.js",
+      "sha256": "ace9a6dd793cf2531953a6180a350ab6303cdea85af042f0a01a97fd71701400",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "modules/File.js.LICENSE.txt",
+      "url": "https://raw.githubusercontent.com/takos-inc/cyberchef/0c0a0d26859c328c3370b7046dfffe2356106831/deploy/takoform-edge-v1/artifacts/assets/modules/File.js.LICENSE.txt",
+      "sha256": "1acbb250b4ce1c3d151b682450e49535be294a410c5e6aef6b21ed162f72b69f",
+      "mediaType": "text/plain"
+    },
+    {
+      "path": "modules/Handlebars.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/cyberchef/0c0a0d26859c328c3370b7046dfffe2356106831/deploy/takoform-edge-v1/artifacts/assets/modules/Handlebars.js",
+      "sha256": "8eede69cdaf47e78790be00da37942a09e29380fe6be557242e45780b0833c4b",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "modules/Handlebars.js.LICENSE.txt",
+      "url": "https://raw.githubusercontent.com/takos-inc/cyberchef/0c0a0d26859c328c3370b7046dfffe2356106831/deploy/takoform-edge-v1/artifacts/assets/modules/Handlebars.js.LICENSE.txt",
+      "sha256": "fe901fa48221a5009f6488272bc2b292a63853e07caabe661b5fb6e01902d7b7",
+      "mediaType": "text/plain"
+    },
+    {
+      "path": "modules/Hashing.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/cyberchef/0c0a0d26859c328c3370b7046dfffe2356106831/deploy/takoform-edge-v1/artifacts/assets/modules/Hashing.js",
+      "sha256": "f719f9d503432f15bf40320543b70e01976078f5685506e12dd14cdb3cfb7eb5",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "modules/Hashing.js.LICENSE.txt",
+      "url": "https://raw.githubusercontent.com/takos-inc/cyberchef/0c0a0d26859c328c3370b7046dfffe2356106831/deploy/takoform-edge-v1/artifacts/assets/modules/Hashing.js.LICENSE.txt",
+      "sha256": "977b60411eed0ba823b1a3423b19ace42af35ee6f3fbc779bd2b6cc8e26f87fc",
+      "mediaType": "text/plain"
+    },
+    {
+      "path": "modules/Image.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/cyberchef/0c0a0d26859c328c3370b7046dfffe2356106831/deploy/takoform-edge-v1/artifacts/assets/modules/Image.js",
+      "sha256": "041a5f6915cd438ea12ed91e9863ff24d7222643452f90ff7d7e8759990d6d52",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "modules/Image.js.LICENSE.txt",
+      "url": "https://raw.githubusercontent.com/takos-inc/cyberchef/0c0a0d26859c328c3370b7046dfffe2356106831/deploy/takoform-edge-v1/artifacts/assets/modules/Image.js.LICENSE.txt",
+      "sha256": "e7f7bb1e2d6abaac951c52dd05ceef5da2a016ee729760edf9b513795f4ec67b",
+      "mediaType": "text/plain"
+    },
+    {
+      "path": "modules/Jq.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/cyberchef/0c0a0d26859c328c3370b7046dfffe2356106831/deploy/takoform-edge-v1/artifacts/assets/modules/Jq.js",
+      "sha256": "aafd89fb3cc5db4a31e5dc9f27283c1087af1d429d8a7c4a396fd1d52045374f",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "modules/Jq.js.LICENSE.txt",
+      "url": "https://raw.githubusercontent.com/takos-inc/cyberchef/0c0a0d26859c328c3370b7046dfffe2356106831/deploy/takoform-edge-v1/artifacts/assets/modules/Jq.js.LICENSE.txt",
+      "sha256": "12e662eda3a782834f9fe0496c5ec9f236efe57bd3c9f21f4265ed5f4693884d",
+      "mediaType": "text/plain"
+    },
+    {
+      "path": "modules/OCR.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/cyberchef/0c0a0d26859c328c3370b7046dfffe2356106831/deploy/takoform-edge-v1/artifacts/assets/modules/OCR.js",
+      "sha256": "b93623acbc958b05372b826f66b1ec5bcd85bca98d796e35d6edb6d64858bb8a",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "modules/OCR.js.LICENSE.txt",
+      "url": "https://raw.githubusercontent.com/takos-inc/cyberchef/0c0a0d26859c328c3370b7046dfffe2356106831/deploy/takoform-edge-v1/artifacts/assets/modules/OCR.js.LICENSE.txt",
+      "sha256": "53c9757cac3cf2baaa8f73aaa5c90db1430a5098045ff6cf7cbb7216b12a030b",
+      "mediaType": "text/plain"
+    },
+    {
+      "path": "modules/PGP.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/cyberchef/0c0a0d26859c328c3370b7046dfffe2356106831/deploy/takoform-edge-v1/artifacts/assets/modules/PGP.js",
+      "sha256": "181fb85ba0db5aa723ecfbc22e4a09016540be57ccf0674fef70792ff06ab048",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "modules/PGP.js.LICENSE.txt",
+      "url": "https://raw.githubusercontent.com/takos-inc/cyberchef/0c0a0d26859c328c3370b7046dfffe2356106831/deploy/takoform-edge-v1/artifacts/assets/modules/PGP.js.LICENSE.txt",
+      "sha256": "0c0e5b53d504f9593bb6e3cf565e6f797360f0f492b6095ece87459463e10ea6",
+      "mediaType": "text/plain"
+    },
+    {
+      "path": "modules/Protobuf.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/cyberchef/0c0a0d26859c328c3370b7046dfffe2356106831/deploy/takoform-edge-v1/artifacts/assets/modules/Protobuf.js",
+      "sha256": "2c03ef37cbbd008d4a2b8e1bce228004404f7d73ffb71a27d2f7d54969f3bc27",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "modules/Protobuf.js.LICENSE.txt",
+      "url": "https://raw.githubusercontent.com/takos-inc/cyberchef/0c0a0d26859c328c3370b7046dfffe2356106831/deploy/takoform-edge-v1/artifacts/assets/modules/Protobuf.js.LICENSE.txt",
+      "sha256": "331d0bb0e1625131c1c12aec0b32490d75e9bd45aa1c0aa12f24e992f8968f5b",
+      "mediaType": "text/plain"
+    },
+    {
+      "path": "modules/PublicKey.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/cyberchef/0c0a0d26859c328c3370b7046dfffe2356106831/deploy/takoform-edge-v1/artifacts/assets/modules/PublicKey.js",
+      "sha256": "f8e3190d58a6c92cb14430a187351b5d71a4714ae52dcc5a905bae68eda7c389",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "modules/PublicKey.js.LICENSE.txt",
+      "url": "https://raw.githubusercontent.com/takos-inc/cyberchef/0c0a0d26859c328c3370b7046dfffe2356106831/deploy/takoform-edge-v1/artifacts/assets/modules/PublicKey.js.LICENSE.txt",
+      "sha256": "37ac0fdfa7bec080d2714f79aacf626c09eddd2f3a7af0975182bff19f278829",
+      "mediaType": "text/plain"
+    },
+    {
+      "path": "modules/Regex.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/cyberchef/0c0a0d26859c328c3370b7046dfffe2356106831/deploy/takoform-edge-v1/artifacts/assets/modules/Regex.js",
+      "sha256": "3cf7b7d02cc67cdaefc6c9a44f94d31dec5a39656b80f697522569eae9f74249",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "modules/Regex.js.LICENSE.txt",
+      "url": "https://raw.githubusercontent.com/takos-inc/cyberchef/0c0a0d26859c328c3370b7046dfffe2356106831/deploy/takoform-edge-v1/artifacts/assets/modules/Regex.js.LICENSE.txt",
+      "sha256": "709a4340afa70ecc00d0b28d2b50751e50ee5040cd645f05b3c51ec5c67080ab",
+      "mediaType": "text/plain"
+    },
+    {
+      "path": "modules/Serialise.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/cyberchef/0c0a0d26859c328c3370b7046dfffe2356106831/deploy/takoform-edge-v1/artifacts/assets/modules/Serialise.js",
+      "sha256": "bba442faf0445f2b912de335b74034b11278e32b64738c460c2fc1303640bf6c",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "modules/Serialise.js.LICENSE.txt",
+      "url": "https://raw.githubusercontent.com/takos-inc/cyberchef/0c0a0d26859c328c3370b7046dfffe2356106831/deploy/takoform-edge-v1/artifacts/assets/modules/Serialise.js.LICENSE.txt",
+      "sha256": "3cc7b2f1f514bd064e60bd19ffe5c9d6598d5a9ee7d1646146076e1e689b2c38",
+      "mediaType": "text/plain"
+    },
+    {
+      "path": "modules/Shellcode.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/cyberchef/0c0a0d26859c328c3370b7046dfffe2356106831/deploy/takoform-edge-v1/artifacts/assets/modules/Shellcode.js",
+      "sha256": "87be2919a59bd969913b98f4189f4cf34ec64187ff1557712aaba71cc6a4b1b0",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "modules/Shellcode.js.LICENSE.txt",
+      "url": "https://raw.githubusercontent.com/takos-inc/cyberchef/0c0a0d26859c328c3370b7046dfffe2356106831/deploy/takoform-edge-v1/artifacts/assets/modules/Shellcode.js.LICENSE.txt",
+      "sha256": "b31687879a2a9f1236796ff0107e0e01281f84e6e163fdeba15da7a95f817503",
+      "mediaType": "text/plain"
+    },
+    {
+      "path": "modules/URL.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/cyberchef/0c0a0d26859c328c3370b7046dfffe2356106831/deploy/takoform-edge-v1/artifacts/assets/modules/URL.js",
+      "sha256": "9bf469d8745a83f3a4af8eb377428575df6af73e6727a6d6e6b6393b6a8a1f38",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "modules/URL.js.LICENSE.txt",
+      "url": "https://raw.githubusercontent.com/takos-inc/cyberchef/0c0a0d26859c328c3370b7046dfffe2356106831/deploy/takoform-edge-v1/artifacts/assets/modules/URL.js.LICENSE.txt",
+      "sha256": "8d08f0b5b36a0e066615dc5b322ed6a18b79a0fd1accc9558ffc091b5f4f226a",
+      "mediaType": "text/plain"
+    },
+    {
+      "path": "modules/UserAgent.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/cyberchef/0c0a0d26859c328c3370b7046dfffe2356106831/deploy/takoform-edge-v1/artifacts/assets/modules/UserAgent.js",
+      "sha256": "07c3e3186849b64f44d2684e2b3c83cff07acc5b3ea34776c442af7f273a3f33",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "modules/UserAgent.js.LICENSE.txt",
+      "url": "https://raw.githubusercontent.com/takos-inc/cyberchef/0c0a0d26859c328c3370b7046dfffe2356106831/deploy/takoform-edge-v1/artifacts/assets/modules/UserAgent.js.LICENSE.txt",
+      "sha256": "509053d2641cfb8555ba2fb52cf1f1f2681971f45cab68fb841719c56141b06e",
+      "mediaType": "text/plain"
+    },
+    {
+      "path": "modules/Yara.js",
+      "url": "https://raw.githubusercontent.com/takos-inc/cyberchef/0c0a0d26859c328c3370b7046dfffe2356106831/deploy/takoform-edge-v1/artifacts/assets/modules/Yara.js",
+      "sha256": "2e452eea2c3e4aa7f44cda7c3886f45e513877f45e5bde6da9b3205d5ddcbbbb",
+      "mediaType": "application/javascript"
+    },
+    {
+      "path": "modules/Yara.js.LICENSE.txt",
+      "url": "https://raw.githubusercontent.com/takos-inc/cyberchef/0c0a0d26859c328c3370b7046dfffe2356106831/deploy/takoform-edge-v1/artifacts/assets/modules/Yara.js.LICENSE.txt",
+      "sha256": "7b2f46616a40ad3b4fa7f1a3697e1a2fb28e7ec2abeb85f3a3f311e792082ea2",
+      "mediaType": "text/plain"
+    }
+  ]
+}
