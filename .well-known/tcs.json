@@ -1,0 +1,30 @@
+{
+  "schemaVersion": "tcs.repo/v1",
+  "id": "cyberchef",
+  "modulePath": "deploy/takoform-edge-v1",
+  "kind": "worker",
+  "surface": "service",
+  "provider": "edge",
+  "category": "developer",
+  "tags": [
+    "developer",
+    "encoding",
+    "crypto",
+    "security",
+    "utilities"
+  ],
+  "suggestedName": "cyberchef",
+  "name": {
+    "ja": "CyberChef",
+    "en": "CyberChef"
+  },
+  "description": {
+    "ja": "暗号化・エンコード・圧縮・ハッシュ計算・データ解析など数百種類の操作をレシピとして組み合わせてブラウザ内で実行できる多機能データ変換ツールです。",
+    "en": "The Cyber Swiss Army Knife for encoding, encryption, compression, hashing, and data parsing in the browser with composable drag-and-drop recipes."
+  },
+  "badge": {
+    "ja": "すぐ使える",
+    "en": "Ready"
+  },
+  "iconUrl": "src/web/static/images/cyberchef-512x512.png"
+}
