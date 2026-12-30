@@ -13,6 +13,12 @@ This package deploys CyberChef to [Takosumi](https://takosumi.com) / Takoform Ed
 - OpenTofu module in `deploy/takoform-edge-v1/` targeting `registry.opentofu.org/takos-inc/edge` (`~> 1.0`).
 - Runs 100% client-side in your browser — no backend server or external storage required.
 
+## Edge v2 static build
+
+Use Node 24 and the committed lockfile. Run `npm ci`, then `npx grunt prod --edge-site`.
+The hosted site uses the Web files in `build/prod`. The standalone ZIP, checksum file, bundle report and precompressed copies stay out of the site manifest. Keep the compressed OCR data that the app loads directly.
+The download dialog links to the matching upstream release. The regular standalone build still uses its own archive and checksum.
+
 ## Upstream & License
 
 - **Upstream repository**: https://github.com/gchq/CyberChef

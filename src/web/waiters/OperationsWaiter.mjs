@@ -205,6 +205,8 @@ class OperationsWaiter {
             .popover({trigger: "manual"})
             .on("mouseenter", function(e) {
                 if (e.buttons > 0 || self.manager.recipe.dragInProgress) return; // Mouse button held down - likely dragging an operation
+                // A tap also fires mouseenter. Hover help must not cover the next search result.
+                if (window.matchMedia("(pointer: coarse)").matches) return;
                 const _this = this;
                 $(this).popover("show");
                 $(".popover").on("mouseleave", function () {
@@ -230,7 +232,25 @@ class OperationsWaiter {
      * @param {event} e
      */
     operationDblclick(e) {
-        const li = e.target;
+        const li = e.target.closest(".op-list li.operation");
+        if (!li) return;
+        if (li.closest("#search-results") && window.matchMedia("(pointer: coarse)").matches) return;
+
+        this.manager.recipe.addOperation(li.textContent);
+    }
+
+
+    /**
+     * Adds an operation from the search results on touch-first devices, where doubleclick is not
+     * available. Ignore the second click of a double-tap so it does not add the operation twice.
+     *
+     * @param {MouseEvent} e
+     */
+    operationClick(e) {
+        if (!window.matchMedia("(pointer: coarse)").matches || e.detail > 1) return;
+
+        const li = e.target.closest("#search-results li.operation");
+        if (!li) return;
 
         this.manager.recipe.addOperation(li.textContent);
     }

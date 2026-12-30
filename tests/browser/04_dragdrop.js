@@ -115,6 +115,60 @@ module.exports = {
         utils.expectOutput(browser, "aGVsbG8=");
     },
 
+    "Tap a searched operation into the recipe on narrow touch screens": browser => {
+        browser
+            .execute(function() {
+                const nativeMatchMedia = window.matchMedia.bind(window);
+                window.__nativeMatchMedia = nativeMatchMedia;
+                window.matchMedia = query => {
+                    if (query === "(pointer: coarse)") return {matches: true};
+                    return nativeMatchMedia(query);
+                };
+            });
+
+        for (const width of [390, 320]) {
+            browser
+                .resizeWindow(width, 844)
+                .pause(100);
+            // setInput clears the recipe, so set text before testing the tap.
+            utils.setInput(browser, "Sample text 123", false);
+            searchFor(browser, "To Upper case");
+
+            browser
+                .click("#search-results li.operation")
+                .waitForElementVisible("#rec-list li.operation", 2000);
+            utils.expectRecipeOrder(browser, ["To Upper case"]);
+
+            utils.bake(browser);
+            utils.expectOutput(browser, "SAMPLE TEXT 123");
+        }
+
+        clearRecipe(browser);
+        browser
+            .clearValue("#search")
+            .sendKeys("#search", browser.Keys.END)
+            .click('a[data-target="#catDataformat"]')
+            .pause(100)
+            .doubleClick("#catDataformat li.operation")
+            .waitForElementVisible("#rec-list li.operation", 2000);
+        utils.expectRecipeOrder(browser, ["To Hexdump"]);
+
+        browser
+            .execute(function() {
+                window.matchMedia = window.__nativeMatchMedia;
+                delete window.__nativeMatchMedia;
+            })
+            .resizeWindow(1280, 800)
+            .pause(100);
+        clearRecipe(browser);
+        searchFor(browser, "To Upper case");
+
+        browser
+            .doubleClick("#search-results li.operation")
+            .waitForElementVisible("#rec-list li.operation", 2000);
+        utils.expectRecipeOrder(browser, ["To Upper case"]);
+    },
+
     /**
      * T2 (Technique A). Guards the popover teardown in createSortableSeedList's onStart: the dragged
      * stub has its popover disposed, and opSortEnd is responsible for putting one back on whichever

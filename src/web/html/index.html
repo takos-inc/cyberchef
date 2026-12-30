@@ -169,7 +169,7 @@
             </div>
             <div id="workspace-wrapper">
                 <div id="operations" class="split split-horizontal no-select">
-                    <div class="title no-select" data-help-title="Operations list" data-help="<p>The Operations list contains all the operations in CyberChef arranged into categories. Some operations may be present in multiple categories. You can search for operations using the search box.</p><p>To use an operation, either double click it, or drag it into the Recipe pane. You will then be able to configure its arguments (or 'Ingredients' in CyberChef terminology).</p>">
+                        <div class="title no-select" data-help-title="Operations list" data-help="<p>The Operations list contains all the operations in CyberChef arranged into categories. Some operations may be present in multiple categories. You can search for operations using the search box.</p><p>To use an operation, either double click it, or drag it into the Recipe pane. On touch screens, search for an operation and tap the result. You will then be able to configure its arguments (or 'Ingredients' in CyberChef terminology).</p>">
                         Operations
                         <span class="op-count"></span>
                     </div>
@@ -862,7 +862,11 @@
                             There are three operations that make calls to external services, those being the 'Show on map' operation which downloads map tiles from wikimedia.org, the 'DNS over HTTPS' operation which resolves DNS requests using either Google or Cloudflare services, and the 'HTTP request' operation that calls out to the configured URL you enter. You can confirm what network requests are made using your browser's developer console (F12) and viewing the Network tab.
                         </p>
                         <p>
+                            <% if (htmlWebpackPlugin.options.edgeSite) { %>
+                            To use CyberChef offline, open the original project's release page and download its standalone archive. The upstream build may differ from this site.
+                            <% } else { %>
                             If you would like to download your own standalone copy of CyberChef to run in a segregated network or where there is limited or no Internet connectivity, you can get a ZIP file containing the whole web app below. This can be run locally or hosted on a web server with no configuration required.
+                            <% } %>
                         </p>
                         <p>
                             Be aware that the standalone version will never update itself, meaning it will not receive bug fixes or new features until you re-download newer versions manually.
@@ -874,9 +878,15 @@
                             <li>The changelog for this version can be viewed <a href="https://github.com/gchq/CyberChef/blob/v<%= htmlWebpackPlugin.options.latestReleaseVersion %>/CHANGELOG.md">here</a></li>
                             <li>&copy; Crown Copyright 2016-<%= htmlWebpackPlugin.options.compileYear %></li>
                             <li>Released under the Apache Licence, Version 2.0</li>
+                            <% if (!htmlWebpackPlugin.options.edgeSite) { %>
                             <li>SHA256 hash: DOWNLOAD_HASH_PLACEHOLDER</li>
+                            <% } %>
                         </ul>
+                        <% if (htmlWebpackPlugin.options.edgeSite) { %>
+                        <a href="https://github.com/gchq/CyberChef/releases/tag/v<%= htmlWebpackPlugin.options.latestReleaseVersion %>" target="_blank" rel="noopener noreferrer" class="btn btn-outline-primary">View upstream release</a>
+                        <% } else { %>
                         <a href="<%= htmlWebpackPlugin.options.downloadZipFilename %>" download class="btn btn-outline-primary">Download ZIP file</a>
+                        <% } %>
                     </div>
                     <div class="modal-footer">
                         <button type="button" class="btn btn-primary" data-dismiss="modal">Ok</button>

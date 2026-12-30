@@ -157,6 +157,7 @@ module.exports = function (grunt) {
                         version: version,
                         latestReleaseVersion: pkg.version,
                         downloadZipFilename: downloadZipFilename,
+                        edgeSite: Boolean(grunt.option("edge-site")),
                         minify: {
                             removeComments: true,
                             collapseWhitespace: true,
